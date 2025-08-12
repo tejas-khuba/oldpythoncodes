@@ -1,0 +1,22 @@
+comparision operators: used to compare two values and evaluate them down to a boolean value
+boolean operators: used to combine two conditional statements and return a boolean value
+
+uses of comaprision operators:
+used in conditional statements
+used in loops
+used in sorting algorithms
+used in searching algorithmsused in data validation
+used in data filtering (list comprehension)
+
+list.insert[i,"value"]
+
+not for list.sort():
+    spam=spam.sort()
+    cannot sort both ints and strs
+    ASCII betical order uppercase>lowercase
+    can use reverse=True
+    can use a key in list.sort()
+
+a reference is a value that points to some bit of data
+a list reference is a value that points to a list
+list variables dont actually contain lists, they contain references to the lists
